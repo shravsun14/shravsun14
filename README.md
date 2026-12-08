@@ -32,33 +32,29 @@
 
 ---
 
-## Projects
+## Selected public projects
 
-I’m reviewing my projects before sharing them publicly. This profile will link projects after they are public and ready to share.
+| Project | Description |
+| --- | --- |
+| [Captive Portal](https://github.com/shravsun14/captive-portal) | Raspberry Pi network setup for headless devices. Coded by me. |
+| [Exam Clock](https://github.com/shravsun14/exam-clock) | Native macOS clock, countdown timer, and stopwatch. Coded by me. |
+| [Files Organise](https://github.com/shravsun14/files-organise) | Local file indexing and organisation review tool. I designed the system architecture; AI assisted with coding. |
+| [Keyboard Style Creator](https://github.com/shravsun14/keyboard-style-creator) | Audio workflow for creating Yamaha keyboard style resources. I designed the system architecture; AI assisted with coding. |
+| [Smart Plant Feeder](https://github.com/shravsun14/smart-plant-feeder) | Raspberry Pi soil monitor and plant watering dashboard. |
+| [Text Page](https://github.com/shravsun14/text-page) | Static writing page that keeps notes in the browser. Coded by me. |
+| [VEX IQ Slapshot](https://github.com/shravsun14/vex-iq-slapshot-2022-2023) | Robot code from the 2022–2023 VEX IQ season. |
+| [Wi-Fi QR Code Generator](https://github.com/shravsun14/wifi-qr-code-generator) | Local command-line tool for generating Wi-Fi QR codes. |
 
 ---
 
 <div align="center">
   <h2>📊 GitHub Stats</h2>
-  <table style="border: none;">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=shravsun14&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Shravan's GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=shravsun14&theme=tokyonight&hide_border=true" alt="Shravan's GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <h2>📈 Contribution Graph</h2>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shravsun14&bg_color=1a1b27&color=70a5fd&line=38bdae&point=FFFFFF&hide_border=true" alt="Shravan's contribution graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shravsun14&theme=tokyonight&hide_border=true" alt="Shravan's GitHub streak" />
+  <p><a href="https://github.com/shravsun14">View my GitHub profile and contribution calendar</a></p>
 </div>
 
 ---
 
 <p align="center">
-  <a href="https://about.shravsun.com">🌐 about.shravsun.com</a>
+  <a href="https://shravsun.com">🌐 shravsun.com</a>
 </p>
