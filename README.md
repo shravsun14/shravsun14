@@ -1,31 +1,64 @@
 <div align="center">
-
-# Hi, I'm Shravan Sundar 👋
-
-I build software and hardware projects, with a particular interest in practical apps, Raspberry Pi, and robotics.
-
-**Technologies:** Python · Swift and SwiftUI · Kotlin · JavaScript · HTML and CSS · Raspberry Pi · VEX IQ
-
+  <h1>Hey there! I'm Shravan Sundar. 👋</h1>
+  <h3>Aspiring Software Engineer | Linux & Python Enthusiast</h3>
+  <p>
+    I am a self-taught programmer with an interest in <b>Robotics</b>, <b>Network Security</b>, and <b>HomeLab Infrastructure</b>.<br>
+    I enjoy building practical projects with Python, Swift and SwiftUI, Kotlin, JavaScript, Linux, and hardware such as Raspberry Pi.
+  </p>
 </div>
 
-## Selected projects
+---
 
-The project repositories linked below are private and can only be viewed by invited collaborators.
+<div align="center">
+  <h2>🧰 Tools & Technologies</h2>
 
-| Project | What it does | Notes |
-| --- | --- | --- |
-| [Captive Portal](https://github.com/shravsun14/captive-portal) | A Raspberry Pi Wi-Fi setup portal for headless devices. | Coded by me. |
-| [Exam Clock](https://github.com/shravsun14/exam-clock) | A macOS clock, countdown timer, and stopwatch. | Coded by me. |
-| [Family Tree](https://github.com/shravsun14/family-tree) | A local editor for family and pet relationships. | I designed the system architecture; AI assisted with coding. |
-| [Files Organise](https://github.com/shravsun14/files-organise) | A local tool for indexing files and reviewing organisation suggestions. | I designed the system architecture; AI assisted with coding. |
-| [Focus and Alarm](https://github.com/shravsun14/focus-and-alarm) | An Android app and macOS companion for schedules and alarms. | Includes shared configuration tools. |
-| [GCSE Timetable](https://github.com/shravsun14/gcse-timetable) | A static results countdown and exam timetable. | Coded by me. |
-| [Keyboard Style Creator](https://github.com/shravsun14/keyboard-style-creator) | An audio workflow for creating Yamaha keyboard style resources. | I designed the system architecture; AI assisted with coding. |
-| [Smart Plant Feeder](https://github.com/shravsun14/smart-plant-feeder) | A Raspberry Pi soil monitor and plant watering dashboard. | Uses a moisture sensor and optional pump and lighting controls. |
-| [Text Page](https://github.com/shravsun14/text-page) | A static writing page that keeps notes in the browser. | Coded by me. |
-| [VEX IQ Slapshot](https://github.com/shravsun14/vex-iq-slapshot-2022-2023) | Robot code from the 2022–2023 VEX IQ Slapshot season. | Assistant Programmer. |
-| [Wi-Fi QR Code Generator](https://github.com/shravsun14/wifi-qr-code-generator) | A local command-line tool for generating Wi-Fi QR codes. | Generated QR images contain network credentials and are kept out of the repository. |
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=white" alt="macOS" />
 
-## More
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
 
-- [Personal website](https://about.shravsun.com)
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+
+  <img src="https://img.shields.io/badge/Onshape-165C88?style=for-the-badge&logo=onshape&logoColor=white" alt="Onshape" />
+  <img src="https://img.shields.io/badge/VEX_Robotics-DA291C?style=for-the-badge&logo=vex-robotics&logoColor=white" alt="VEX Robotics" />
+</div>
+
+---
+
+## Projects
+
+I’m reviewing my projects before sharing them publicly. This profile will link projects after they are public and ready to share.
+
+---
+
+<div align="center">
+  <h2>📊 GitHub Stats</h2>
+  <table style="border: none;">
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=shravsun14&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Shravan's GitHub Stats" />
+      </td>
+      <td>
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=shravsun14&theme=tokyonight&hide_border=true" alt="Shravan's GitHub Streak" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <h2>📈 Contribution Graph</h2>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shravsun14&bg_color=1a1b27&color=70a5fd&line=38bdae&point=FFFFFF&hide_border=true" alt="Shravan's contribution graph" />
+</div>
+
+---
+
+<p align="center">
+  <a href="https://about.shravsun.com">🌐 about.shravsun.com</a>
+</p>
