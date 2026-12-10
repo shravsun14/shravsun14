@@ -15,11 +15,11 @@
 
 ### About me
 
-- 🛠️ I like building **practical things that run every day**: a self-hosted homelab, a plant that waters itself, apps I use for exams and focus.
-- 🏠 My **Raspberry Pi** runs 20+ Docker services behind Traefik, a Cloudflare Tunnel and Authentik single sign-on.
-- 🤖 I got into programming through **VEX IQ robotics**. I was assistant programmer on a team that won a **national-level programming award**.
-- 🔐 Currently interested in **network infrastructure**, Linux, and how to run self-hosted services reliably and safely on the internet.
-- 🧠 Some projects are coded entirely by me. On others I designed the system and used AI to help write the code.
+- I like building **practical things that run every day**: a self-hosted homelab, a plant that waters itself, apps I use for exams and focus.
+- My **Raspberry Pi** runs 20+ Docker services behind Traefik, a Cloudflare Tunnel and Authentik single sign-on.
+- I got into programming through **VEX IQ robotics**. I was assistant programmer on a team that won a **national-level programming award**.
+- Currently interested in **network infrastructure**, Linux, and how to run self-hosted services reliably and safely on the internet.
+- Some projects are coded entirely by me. On others I designed the system and used AI to help write the code.
 
 ---
 
@@ -117,8 +117,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=shravsun14&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <a href="https://shravsun.com">🌐 shravsun.com</a>
 </p>
