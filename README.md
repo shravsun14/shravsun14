@@ -3,7 +3,7 @@
 # Hi, I'm Shravan 👋
 
 <a href="https://shravsun.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5865F2&center=true&vCenter=true&width=620&lines=Self-taught+programmer;Running+a+homelab+on+a+Raspberry+Pi+5;Robotics+%E2%80%A2+Network+security+%E2%80%A2+Self-hosting;Python+%E2%80%A2+Swift+%E2%80%A2+Kotlin+%E2%80%A2+JavaScript" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5865F2&center=true&vCenter=true&width=620&lines=Self-taught+programmer;Running+a+homelab+on+a+Raspberry+Pi;Robotics+%E2%80%A2+Network+infrastructure+%E2%80%A2+Self-hosting;Python+%E2%80%A2+Swift+%E2%80%A2+HTML%2FCSS+%E2%80%A2+JavaScript" alt="Typing intro" />
 </a>
 
 <p>
@@ -16,9 +16,9 @@
 ### About me
 
 - 🛠️ I like building **practical things that run every day**: a self-hosted homelab, a plant that waters itself, apps I use for exams and focus.
-- 🏠 My **Raspberry Pi 5** runs 20+ Docker services behind Traefik, a Cloudflare Tunnel and Authentik single sign-on.
+- 🏠 My **Raspberry Pi** runs 20+ Docker services behind Traefik, a Cloudflare Tunnel and Authentik single sign-on.
 - 🤖 I got into programming through **VEX IQ robotics**. I was assistant programmer on a team that won a **national-level programming award**.
-- 🔐 Currently interested in **network security**, Linux and infrastructure, and how to make self-hosted services safe to expose to the internet.
+- 🔐 Currently interested in **network infrastructure**, Linux, and how to run self-hosted services reliably and safely on the internet.
 - 🧠 Some projects are coded entirely by me. On others I designed the system and used AI to help write the code.
 
 ---
@@ -29,7 +29,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/shravsun14/home-server">🏠 home-server</a></h4>
-      <p>The infrastructure-as-code for my Raspberry Pi 5 homelab. Every service is a Docker Compose stack: Traefik, Authentik SSO (forward-auth, OIDC, LDAP), a Cloudflare Tunnel, AdGuard Home, Nextcloud, Vaultwarden, Home Assistant, Matrix, Grafana and more. No open HTTP ports, and secrets kept out of Git.</p>
+      <p>The infrastructure-as-code for my Raspberry Pi homelab. Every service is a Docker Compose stack: Traefik, Authentik SSO (forward-auth, OIDC, LDAP), a Cloudflare Tunnel, AdGuard Home, Nextcloud, Vaultwarden, Home Assistant, Matrix, Grafana and more. No open HTTP ports, and secrets kept out of Git.</p>
       <p>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
         <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white" alt="Traefik" />
@@ -39,7 +39,7 @@
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/shravsun14/smart-plant-feeder">🌱 smart-plant-feeder</a></h4>
-      <p>An IoT plant watering system. A Raspberry Pi 3 reads a soil moisture sensor and drives the pump, grow light and camera. My Pi 5 polls it over Tailscale, stores moisture history and hourly timelapse photos, schedules the light, and serves a React dashboard behind SSO.</p>
+      <p>An IoT plant watering system. A Raspberry Pi 3 reads a soil moisture sensor and drives the pump, grow light and camera. My home server polls it over Tailscale, stores moisture history and hourly timelapse photos, schedules the light, and serves a React dashboard behind SSO.</p>
       <p>
         <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -87,18 +87,28 @@
 ### 🧰 Tech I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,swift,kotlin,js,react,nodejs,html,css,tailwind,fastapi,flask,sqlite&perline=12" alt="Languages and frameworks" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,raspberrypi,bash,cloudflare,git,vscode,androidstudio&perline=12" alt="Infrastructure and tools" />
+  <img src="https://img.shields.io/badge/Python-2EA043?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML%2FCSS-2EA043?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS" />
+  <img src="https://img.shields.io/badge/Swift-F28C28?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/JavaScript-F28C28?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" alt="Traefik" />
-  <img src="https://img.shields.io/badge/Authentik-FD4B2D?style=for-the-badge&logo=authentik&logoColor=white" alt="Authentik" />
-  <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale" />
-  <img src="https://img.shields.io/badge/Home%20Assistant-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" />
-  <img src="https://img.shields.io/badge/Onshape-165C88?style=for-the-badge" alt="Onshape" />
-  <img src="https://img.shields.io/badge/VEX%20Robotics-DA291C?style=for-the-badge&logoColor=white" alt="VEX Robotics" />
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift" title="Swift" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=raspberrypi" width="48" height="48" alt="Raspberry Pi" title="Raspberry Pi" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" title="Bash" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=cloudflare" width="48" height="48" alt="Cloudflare" title="Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code" />
 </p>
 
 ---
