@@ -19,7 +19,7 @@
 - My **Raspberry Pi** runs 20+ Docker services behind Traefik, a Cloudflare Tunnel and Authentik single sign-on.
 - I got into programming through **VEX IQ robotics**. I was assistant programmer on a team that won a **national-level programming award**.
 - Currently interested in **network infrastructure**, Linux, and how to run self-hosted services reliably and safely on the internet.
-- Some projects are coded entirely by me. On others I designed the system and used AI to help write the code.
+- Some projects are coded entirely by me. On others I designed the system architecture and used AI to help write the code.
 
 ---
 
